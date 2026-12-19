@@ -10,6 +10,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0009-palindrome-number](https://github.com/codewitharman/Leetcode/tree/master/0009-palindrome-number) |
 | [0013-roman-to-integer](https://github.com/codewitharman/Leetcode/tree/main/0013-roman-to-integer/) | Easy |
 | [0048-rotate-image](https://github.com/codewitharman/Leetcode/tree/master/0048-rotate-image) |
+| [0066-plus-one](https://github.com/codewitharman/Leetcode/tree/main/0066-plus-one/) | Easy |
 | [0070-climbing-stairs](https://github.com/codewitharman/Leetcode/tree/master/0070-climbing-stairs) |
 | [0171-excel-sheet-column-number](https://github.com/codewitharman/Leetcode/tree/master/0171-excel-sheet-column-number) |
 | [0189-rotate-array](https://github.com/codewitharman/Leetcode/tree/master/0189-rotate-array) |
@@ -73,6 +74,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0048-rotate-image](https://github.com/codewitharman/Leetcode/tree/master/0048-rotate-image) |
 | [0053-maximum-subarray](https://github.com/codewitharman/Leetcode/tree/master/0053-maximum-subarray) |
 | [0055-jump-game](https://github.com/codewitharman/Leetcode/tree/master/0055-jump-game) |
+| [0066-plus-one](https://github.com/codewitharman/Leetcode/tree/main/0066-plus-one/) | Easy |
 | [0074-search-a-2d-matrix](https://github.com/codewitharman/Leetcode/tree/master/0074-search-a-2d-matrix) |
 | [0075-sort-colors](https://github.com/codewitharman/Leetcode/tree/master/0075-sort-colors) |
 | [0081-search-in-rotated-sorted-array-ii](https://github.com/codewitharman/Leetcode/tree/master/0081-search-in-rotated-sorted-array-ii) |
