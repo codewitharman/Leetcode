@@ -3,10 +3,8 @@ class Solution {
 
         int n = nums.length;
         int result[] = new int[n * 2];
-        for (int i = 0; i < nums.length; i++) {
-            result[i] = nums[i];
-            result[i + n] = nums[i];
-        }
+        System.arraycopy(nums, 0, result, 0, n);
+        System.arraycopy(nums, 0, result, n, n);
         return result;
     }
 }
