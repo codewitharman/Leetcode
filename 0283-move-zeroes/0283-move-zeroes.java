@@ -9,8 +9,8 @@ class Solution {
             }
         }
 
-        System.arraycopy(result, 0, nums, 0, result.length);
-
+        for (int i = 0; i < nums.length; i++) {
+            nums[i] = result[i];
+        }
     }
-
 }
